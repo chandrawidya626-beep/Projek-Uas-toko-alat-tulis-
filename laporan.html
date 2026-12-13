@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laporan Penjualan | ATK STORE MANAGEMENT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="laporan.html" data-title="Laporan Penjualan">
+  <aside id="sidebar" class="sidebar"></aside>
+  <div class="wrapper">
+    <header id="navbar" class="navbar"></header>
+    <main class="content">
+      <h2 class="print-title">Laporan Penjualan - ATK STORE MANAGEMENT</h2>
+      <section class="card no-print">
+        <h2>Filter Tanggal</h2>
+        <div class="toolbar">
+          <div class="field"><label for="dari">Dari</label><input id="dari" type="date"></div>
+          <div class="field"><label for="sampai">Sampai</label><input id="sampai" type="date"></div>
+          <div class="actions"><button type="button" id="btnReset" class="btn btn-light">Reset</button><button type="button" id="btnCetak" class="btn btn-primary">🖨️ Cetak Laporan</button></div>
+        </div>
+        <small class="err" id="errTanggal"></small>
+      </section>
+      <section class="cards" aria-label="Ringkasan laporan">
+        <article class="card stat"><span class="ico">🧾</span><div><small>Jumlah Transaksi</small><b id="lapTrx">0</b></div></article>
+        <article class="card stat"><span class="ico">💰</span><div><small>Total Pendapatan</small><b id="lapIncome">Rp0</b></div></article>
+        <article class="card stat"><span class="ico">📦</span><div><small>Barang Terjual</small><b id="lapTerjual">0</b></div></article>
+      </section>
+      <section class="card">
+        <h2>Daftar Transaksi</h2><p class="muted" id="periode" style="margin-bottom:10px"></p>
+        <div class="table-wrap"><table><thead><tr><th>No</th><th>ID</th><th>Waktu</th><th>Barang</th><th class="num">Total</th><th class="num">Bayar</th><th class="num">Kembali</th></tr></thead><tbody id="tbLaporan"></tbody></table></div>
+      </section>
+    </main>
+    <footer id="footer" class="footer"></footer>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/laporan.js"></script>
+</body>
+</html>

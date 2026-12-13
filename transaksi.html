@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transaksi Penjualan | ATK STORE MANAGEMENT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="transaksi.html" data-title="Transaksi Penjualan">
+  <aside id="sidebar" class="sidebar"></aside>
+  <div class="wrapper">
+    <header id="navbar" class="navbar"></header>
+    <main class="content">
+      <div class="grid2">
+        <section class="card">
+          <h2>🛒 Keranjang Belanja</h2>
+          <div class="form-grid">
+            <div class="field"><label for="pilihBarang">Barang</label><select id="pilihBarang"></select></div>
+            <div class="field"><label for="qty">Jumlah</label><input id="qty" type="number" min="1" value="1"></div>
+          </div>
+          <small class="err" id="errBarang"></small>
+          <button type="button" id="btnTambah" class="btn btn-primary">➕ Tambah ke Keranjang</button>
+          <div class="table-wrap" style="margin-top:14px"><table><thead><tr><th>Barang</th><th>Harga</th><th>Qty</th><th>Subtotal</th><th></th></tr></thead><tbody id="tbKeranjang"></tbody></table></div>
+        </section>
+        <section class="card">
+          <h2>💳 Pembayaran</h2>
+          <div class="total-box"><span>Total Pembayaran</span><span id="totalBayar">Rp0</span></div>
+          <div class="field"><label for="bayar">Uang Pelanggan (Rp)</label><input id="bayar" type="number" min="0" placeholder="Contoh: 50000"><small class="err" id="errBayar"></small></div>
+          <p class="kembali" id="kembalian">Kembalian: Rp0</p>
+          <div class="actions"><button type="button" id="btnSimpanTrx" class="btn btn-primary">💾 Simpan Transaksi</button><button type="button" id="btnKosongkan" class="btn btn-light">Kosongkan</button></div>
+        </section>
+      </div>
+      <section class="card" style="margin-top:20px">
+        <h2>🧾 Riwayat Transaksi (10 terakhir)</h2>
+        <div class="table-wrap"><table><thead><tr><th>ID</th><th>Waktu</th><th>Barang</th><th class="num">Total</th></tr></thead><tbody id="tbRiwayat"></tbody></table></div>
+      </section>
+    </main>
+    <footer id="footer" class="footer"></footer>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/transaksi.js"></script>
+</body>
+</html>

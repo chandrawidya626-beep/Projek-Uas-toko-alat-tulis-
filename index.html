@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | ATK STORE MANAGEMENT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index.html" data-title="Dashboard">
+  <aside id="sidebar" class="sidebar"></aside>
+  <div class="wrapper">
+    <header id="navbar" class="navbar"></header>
+    <main class="content">
+      <section class="cards" aria-label="Statistik">
+        <article class="card stat"><span class="ico">📦</span><div><small>Total Produk</small><b id="statProduk">0</b></div></article>
+        <article class="card stat"><span class="ico">🧮</span><div><small>Jumlah Stok Barang</small><b id="statStok">0</b></div></article>
+        <article class="card stat"><span class="ico">🧾</span><div><small>Total Transaksi</small><b id="statTrx">0</b></div></article>
+        <article class="card stat"><span class="ico">💰</span><div><small>Total Pendapatan</small><b id="statIncome">Rp0</b></div></article>
+      </section>
+      <section class="card">
+        <h2>Ringkasan Penjualan</h2>
+        <p>Hari ini: <b id="sumHariIni">-</b></p>
+        <p>Total barang terjual: <b id="sumTerjual">-</b></p>
+      </section>
+      <div class="grid2">
+        <section class="card">
+          <h2>⚠️ Produk Stok Menipis</h2>
+          <div class="table-wrap"><table><thead><tr><th>Barang</th><th>Kategori</th><th>Stok</th></tr></thead><tbody id="tbStok"></tbody></table></div>
+        </section>
+        <section class="card">
+          <h2>🏆 Produk Terlaris</h2>
+          <div id="terlaris"></div>
+          <h2 style="margin-top:18px">Transaksi Terakhir</h2>
+          <div class="table-wrap"><table><thead><tr><th>ID</th><th>Tanggal</th><th class="num">Total</th></tr></thead><tbody id="trxTerakhir"></tbody></table></div>
+        </section>
+      </div>
+    </main>
+    <footer id="footer" class="footer"></footer>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Barang | ATK STORE MANAGEMENT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="barang.html" data-title="Data Barang">
+  <aside id="sidebar" class="sidebar"></aside>
+  <div class="wrapper">
+    <header id="navbar" class="navbar"></header>
+    <main class="content">
+      <section class="card">
+        <h2 id="judulForm">Tambah Barang Baru</h2>
+        <form id="formBarang" novalidate>
+          <input type="hidden" id="idBarang" name="idBarang">
+          <div class="form-grid">
+            <div class="field"><label for="nama">Nama Barang</label><input id="nama" name="nama" type="text" placeholder="Contoh: Stabilo"><small class="err" id="errNama"></small></div>
+            <div class="field"><label for="kategori">Kategori</label>
+              <select id="kategori" name="kategori"><option value="">-- Pilih --</option><option>Buku</option><option>Alat Tulis</option><option>Perlengkapan</option></select><small class="err" id="errKategori"></small></div>
+            <div class="field"><label for="harga">Harga (Rp)</label><input id="harga" name="harga" type="number" min="1" placeholder="5000"><small class="err" id="errHarga"></small></div>
+            <div class="field"><label for="stok">Stok</label><input id="stok" name="stok" type="number" min="0" placeholder="20"><small class="err" id="errStok"></small></div>
+          </div>
+          <div class="actions"><button type="submit" id="btnSimpan" class="btn btn-primary">💾 Simpan</button><button type="button" id="btnBatal" class="btn btn-light">Batal</button></div>
+        </form>
+      </section>
+      <section class="card">
+        <h2>Daftar Barang</h2>
+        <div class="toolbar">
+          <div class="field"><label for="cari">Cari barang</label><input id="cari" type="search" placeholder="🔍 Ketik nama / kategori..."></div>
+          <div class="field"><label for="filterKategori">Kategori</label>
+            <select id="filterKategori"><option value="semua">Semua kategori</option><option>Buku</option><option>Alat Tulis</option><option>Perlengkapan</option></select></div>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>ID</th><th>Nama Barang</th><th>Kategori</th><th>Harga</th><th>Stok</th><th>Aksi</th></tr></thead><tbody id="tbodyBarang"></tbody></table></div>
+      </section>
+    </main>
+    <footer id="footer" class="footer"></footer>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/barang.js"></script>
+</body>
+</html>
